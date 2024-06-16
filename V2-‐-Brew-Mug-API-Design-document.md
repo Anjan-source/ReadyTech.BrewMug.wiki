@@ -1,9 +1,9 @@
-**Project Name: BrewMug API **
+## Project Name: BrewMug API
  
-**1. Overview **
+**1. Overview**
        The BrewMug API is a RESTful web service built using .NET Core. It has Http GET operation to provide Brew Coffee information. 
  
-**2. Architecture **
+**2. Architecture**
 
 **2.1. Layered Architecture** 
  
