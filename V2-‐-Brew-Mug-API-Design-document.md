@@ -4,7 +4,7 @@
        The BrewMug API is a RESTful web service built using .NET Core. It has Http GET operation to provide Brew Coffee information. 
  
 **2. Architecture**
-
+     ![](https://github.com/Anjan-source/ReadyTech.BrewMug/blob/d768578eaf98fd45a26551efdd17663bc07d1ac5/ReadyTech.BrewMug.Api/image.png)
 **2.1. Layered Architecture** 
  
        The API follows a layered architecture pattern, which includes: 
